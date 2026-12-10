@@ -26,14 +26,6 @@ outputs/graf_peta_folium.html            graf di atas peta (buka di browser)
 outputs/dataset_riau_hotspot/            node + edge hasil olahan + DATA_CARD.md
 ```
 
-## Cara menjalankan
-Buka notebook di Google Colab, unggah `DL_FIRE_SV-C2_832525.zip` saat diminta, lalu *Runtime → Run all* (±5 menit di CPU). Poligon Riau diunduh otomatis dari geoBoundaries; bila kelompok punya poligon QGIS sendiri, simpan sebagai `data/riau.geojson`.
 
-## Progres
-- [x] Akuisisi + penggabungan archive/NRT, filter poligon Riau, pembersihan, EDA
-- [x] Pra-proses (split kronologis 70/15/15, label tertile, 13 fitur)
-- [x] Pembentukan graf + statistik graf + visualisasi (statis, peta, interaktif)
-- [x] Arsitektur GCN + pelatihan awal vs MLP, uji sensitivitas ambang awal
-- [ ] Pemilihan ambang final via validasi, ablasi fitur, analisis galat, laporan akhir
 
 Data: NASA FIRMS (https://firms.modaps.eosdis.nasa.gov/). Batas administrasi: geoBoundaries (CC BY 4.0).
