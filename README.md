@@ -1,4 +1,4 @@
-# Klasifikasi Intensitas Titik Panas Kebakaran Hutan dan Lahan di Provinsi Riau Menggunakan Graph Neural Network dan Data NASA FIRMS
+# Klasifikasi Intensitas Titik Panas Kebakaran Hutan dan Lahan di Provinsi Riau Menggunakan Graph Neural Network dan Data NASA FIRMS (2021-2026)
 
 
 Proyek UAS Mata Kuliah **Graf Sains Data** (S1 Sains Data, FMIPA, Universitas Negeri Surabaya — Kelas 2023C).
