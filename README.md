@@ -1,31 +1,29 @@
-# GNN untuk Klasifikasi Intensitas Hotspot Kebakaran Hutan dan Lahan di Provinsi Riau (NASA FIRMS)
+# Klasifikasi Intensitas Titik Panas Karhutla di Provinsi Riau Menggunakan GNN
 
-Proyek UAS Graf Sains Data 2026/2027, Kelas 2023C, Kelompok Aghasi.
-Ketua: Aghasi Yanda Wafa Azizah · Anggota: Bernicca Olivia Sullivani, Nurma Aulia Azizah, Siti Muftiah Ummatun
+Proyek UAS Mata Kuliah **Graf Sains Data** (S1 Sains Data, FMIPA, Universitas Negeri Surabaya — Kelas 2023C).
 
-## Masalah dan tujuan
-Karhutla di Riau berulang tiap kemarau. NASA FIRMS (VIIRS S-NPP) memberi titik panas beserta Fire Radiative Power (FRP). Deteksi yang berdekatan dalam ruang dan waktu biasanya bagian dari kejadian yang sama, tetapi model tabular memperlakukannya terpisah. Proyek ini memodelkan hotspot sebagai graf dan memakai GCN untuk mengklasifikasikan intensitas FRP (rendah / sedang / tinggi).
+## Anggota Kelompok 11
+- **Aghasi Yanda Wafa Azizah** (23031554039) — Ketua
+- **Bernicca Olivia Sullivani** (23031554176)
+- **Nurma Aulia Azizah** (23031554183)
+- **Siti Muftiah Ummatun** (23031554162)
 
-## Desain graf
-| Komponen | Keputusan |
-|---|---|
-| Node | 1 jenis: HOTSPOT (deteksi VIIRS di dalam poligon Riau), 13 fitur |
-| Edge | 1 jenis: SPATIOTEMPORAL_NEAR, jarak Haversine ≤ 5 km **dan** selisih waktu ≤ 24 jam |
-| Arah / bobot | Tidak berarah, tidak berbobot |
-| Label | Tertile FRP dari data latih (FRP tidak masuk fitur) |
-| Tugas | Node classification, inductive temporal (graf train/val/test dibentuk terpisah) |
-| Model | GCN 2 lapis, varian GCN + skip connection, baseline MLP |
+## Ringkasan Dataset & Graf Heterogen
+- **Sumber:** NASA FIRMS VIIRS S-NPP (SV-C2), 2 Jan 2021–27 Okt 2026 (46.388 baris mentah → **21.091** deteksi di Provinsi Riau).
+- **Simpul (40.297 total):** `Hotspot` (21.091) dan `NonHotspot` (19.206 sel grid 2×2 km tanpa hotspot).
+- **Busur (416.827 total):** `SPATIOTEMPORAL_NEAR` H–H (286.433; ≤ 5 km & ≤ 24 jam, terpisah per *split*), `SPATIAL_NEAR` H–N (96.292; ≤ 5 km tanpa syarat waktu, maks 5 sel), dan `ADJACENT` N–N (34.102).
 
-## Struktur repositori
-```
-UAS_GSD_Kelompok_Aghasi_Progress.ipynb   notebook utama (jalankan berurutan)
-data/                                    letakkan 2 CSV FIRMS (atau ZIP) di sini
-outputs/figures/                         01–10 gambar (filter spasial, EDA, statistik graf, visual graf, arsitektur, hasil)
-outputs/graf_interaktif_pyvis.html       graf interaktif (buka di browser)
-outputs/graf_peta_folium.html            graf di atas peta (buka di browser)
-outputs/dataset_riau_hotspot/            node + edge hasil olahan + DATA_CARD.md
-```
+## Hasil Utama Opsi A (Test Set, 3 Seed)
+| Model | Macro-F1 | Accuracy |
+| :--- | :---: | :---: |
+| GCN + skip (H–H) | **0,7675 ± 0,0011** | **0,7759 ± 0,0009** |
+| GCN heterogen (H+N, k=5) | 0,7630 ± 0,0052 | 0,7709 ± 0,0044 |
+| MLP + agregasi (19 fitur) | 0,7623 ± 0,0011 | 0,7695 ± 0,0016 |
+| MLP (13 fitur) | 0,7421 ± 0,0094 | 0,7522 ± 0,0053 |
+| GCN polos (H–H) | 0,6180 ± 0,0059 | 0,6341 ± 0,0029 |
 
-
-
-Data: NASA FIRMS (https://firms.modaps.eosdis.nasa.gov/). Batas administrasi: geoBoundaries (CC BY 4.0).
+## Cara Menjalankan
+1. Instal dependensi: `pip install -r requirements.txt`
+2. Buka `notebooks/pipeline_lengkap_kel11.ipynb` di VS Code atau Google Colab.
+3. Atur sakelar `RUN_TRAINING_A`, `RUN_ABLATION_A`, `RUN_SENSITIVITY_HH`, dan `RUN_TRAINING_B` di sel pertama, lalu jalankan sel secara berurutan.
+4. Untuk Neo4j Desktop, salin CSV dari `neo4j/import/` ke folder *Import* database dan jalankan `neo4j/01_import_neo4j.cypher`.

@@ -1,0 +1,19 @@
+Metrik,Nilai
+Simpul H (Hotspot),21091.0
+"Simpul N (NonHotspot, terkoreksi)",19206.0
+Total Simpul,40297.0
+Edge H-H (SPATIOTEMPORAL_NEAR),286433.0
+Edge H-N (SPATIAL_NEAR),96292.0
+Edge N-N (ADJACENT),34102.0
+Total Edge,416827.0
+Densitas Total,0.000513
+Densitas H-H,0.001288
+Densitas H-N,0.000238
+Densitas N-N,0.000185
+Mean Derajat H (H-H saja),27.16
+Mean Derajat H (total H-H+H-N),31.73
+Mean Derajat N (total H-N+N-N),8.56
+Mean Derajat Semua Simpul,20.69
+Median Derajat Semua Simpul,6.0
+Hotspot terisolasi H-H (deg=0),4068.0
+Hotspot terisolasi total (H+N),15.0
