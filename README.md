@@ -1,4 +1,5 @@
-# Klasifikasi Intensitas Titik Panas Karhutla di Provinsi Riau Menggunakan GNN
+# Klasifikasi Intensitas Titik Panas Kebakaran Hutan dan Lahan di Provinsi Riau Menggunakan Graph Neural Network dan Data NASA FIRMS
+
 
 Proyek UAS Mata Kuliah **Graf Sains Data** (S1 Sains Data, FMIPA, Universitas Negeri Surabaya — Kelas 2023C).
 
