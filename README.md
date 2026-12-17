@@ -22,8 +22,3 @@ Proyek UAS Mata Kuliah **Graf Sains Data** (S1 Sains Data, FMIPA, Universitas Ne
 | MLP (13 fitur) | 0,7421 ± 0,0094 | 0,7522 ± 0,0053 |
 | GCN polos (H–H) | 0,6180 ± 0,0059 | 0,6341 ± 0,0029 |
 
-## Cara Menjalankan
-1. Instal dependensi: `pip install -r requirements.txt`
-2. Buka `notebooks/pipeline_lengkap_kel11.ipynb` di VS Code atau Google Colab.
-3. Atur sakelar `RUN_TRAINING_A`, `RUN_ABLATION_A`, `RUN_SENSITIVITY_HH`, dan `RUN_TRAINING_B` di sel pertama, lalu jalankan sel secara berurutan.
-4. Untuk Neo4j Desktop, salin CSV dari `neo4j/import/` ke folder *Import* database dan jalankan `neo4j/01_import_neo4j.cypher`.
