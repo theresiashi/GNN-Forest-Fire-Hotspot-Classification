@@ -4,9 +4,9 @@ Proyek UAS Mata Kuliah **Graf Sains Data** (S1 Sains Data, FMIPA, Universitas Ne
 
 ## Anggota Kelompok 11
 - **Aghasi Yanda Wafa Azizah** (23031554039) — Ketua
+-  **Siti Muftiah Ummatun** (23031554162)
 - **Bernicca Olivia Sullivani** (23031554176)
 - **Nurma Aulia Azizah** (23031554183)
-- **Siti Muftiah Ummatun** (23031554162)
 
 ## Ringkasan Dataset & Graf Heterogen
 - **Sumber:** NASA FIRMS VIIRS S-NPP (SV-C2), 2 Jan 2021–27 Okt 2026 (46.388 baris mentah → **21.091** deteksi di Provinsi Riau).
