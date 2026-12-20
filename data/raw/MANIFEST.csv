@@ -1,0 +1,4 @@
+berkas,baris,ukuran_KB,sha256,sumber
+fire_archive_SV-C2_832525.csv,37581.0,2955.0,f2223d0726899ecdf96376f739a85cf371feab53d7d6ef8e7f756590b82d853a,"NASA FIRMS Archive Download, VIIRS S-NPP SV-C2 (standar)"
+fire_nrt_SV-C2_832525.csv,8807.0,721.4,eaae2021f7e5ed375563085fdaf0deaae60a3baa3c1b4150fb60c33980aa83bb,"NASA FIRMS Archive Download, VIIRS S-NPP SV-C2 (NRT)"
+idn_adm1_geoboundaries.geojson,,14957.3,9a2c93ed5c956d7b9afeab4882e9aab9c3fceb8be4cafaae6e198223c2cbb3af,https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/main/releaseData/gbOpen/IDN/ADM1/geoBoundaries-IDN-ADM1.geojson

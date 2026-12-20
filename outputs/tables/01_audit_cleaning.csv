@@ -1,0 +1,6 @@
+langkah,jumlah_baris
+Data mentah (archive + NRT),46388
+Di dalam poligon Riau,21091
+Buang baris bernilai kosong (0),21091
+Buang duplikat lat+lon+waktu (0),21091
+Buang nilai fisik tidak valid ≤ 0 (0),21091

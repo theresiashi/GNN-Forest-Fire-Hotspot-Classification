@@ -1,0 +1,12 @@
+metrik,nilai
+Simpul H / N / total,"21,091 / 19,206 / 40,297"
+Busur H–H / H–N / N–N / total,"286,433 / 96,292 / 34,102 / 416,827"
+Densitas total,0.000513
+Densitas H–H / H–N / N–N,0.001288 / 0.000238 / 0.000185
+Derajat H–H: rata-rata / median / maks,27.16 / 6 / 391
+Hotspot terisolasi H–H,"4,068 (19.3%)"
+Tetangga N per hotspot (rata-rata); hotspot tanpa N,4.57; 106 (0.5%)
+Derajat N–N rata-rata / maks,3.55 / 4
+Simpul N yang terhubung ke H,"7,033 (36.6%)"
+Komponen terhubung H–H; terbesar,"6,465; 433 hotspot"
+Homophily H–H (train); heterophily rate,"0.483; 0.517 (acak = 0,333)"

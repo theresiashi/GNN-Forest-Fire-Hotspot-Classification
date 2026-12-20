@@ -1,0 +1,8 @@
+komponen,jumlah
+Simpul Hotspot (H),21091
+Simpul NonHotspot (N),19206
+Total simpul,40297
+Busur H–H SPATIOTEMPORAL_NEAR,286433
+Busur H–N SPATIAL_NEAR,96292
+Busur N–N ADJACENT,34102
+Total busur,416827

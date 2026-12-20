@@ -1,0 +1,6 @@
+,pr_auc,pr_auc,roc_auc,roc_auc,f1_terbakar,f1_terbakar,precision,precision,recall,recall,ambang,ambang
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+model,,,,,,,,,,,,
+MLP (tanpa graf),0.1029,0.0045,0.8335,0.0082,0.1647,0.0104,0.1147,0.0164,0.3049,0.0483,0.6451,0.0241
+GCN polos,0.0841,0.0037,0.8688,0.0104,0.1264,0.003,0.1033,0.0162,0.1793,0.0606,0.8614,0.0811
+GCN + skip,0.1195,0.0421,0.8526,0.0359,0.1674,0.0542,0.1183,0.0509,0.3091,0.0491,0.8642,0.0744

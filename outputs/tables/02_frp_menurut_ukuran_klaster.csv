@@ -1,0 +1,5 @@
+kelompok_klaster,jumlah,pct_rendah,pct_sedang,pct_tinggi,median_frp,pct_malam,pct_type2_archive
+terisolasi (1),4068,50.15,33.6,16.25,1.87,53.37,15.91
+kecil (2–9),6571,36.37,32.31,31.32,2.96,53.2,18.18
+sedang (10–99),6610,22.98,33.03,43.99,4.37,57.73,1.01
+besar (≥100),3842,21.19,35.84,42.97,4.15,65.25,0.29

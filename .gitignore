@@ -1,12 +1,7 @@
-# File melebihi batas 100 MB GitHub
+# Melebihi batas 100 MB GitHub (dibuat ulang oleh notebook 04 sebagai .csv.gz)
 data/processed/dataset_B.csv
-archive_progress/**/dataset_B.csv
-*.csv.bak
+hasil/bernicca/dataset_B.csv
 
-# Hasil ekspor Neo4j (cukup commit skrip .cypher, CSV dibuat oleh notebook)
-neo4j/import/*.csv
-
-# Python & Jupyter cache
 __pycache__/
 .ipynb_checkpoints/
 .venv/
