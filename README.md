@@ -4,10 +4,10 @@ Proyek UAS **Graf Sains Data 2026/2027** · S1 Sains Data FMIPA Universitas Nege
 
 | Anggota | NIM | Kontribusi utama |
 |---|---|---|
-| Aghasi Yanda Wafa Azizah (ketua) | 23031554039 | Desain graf heterogen, akuisisi & pembentukan dataset, integrasi notebook, Neo4j, laporan |
-| Bernicca Olivia Sullivani | 23031554176 | Cleaning check, EDA waktu, dataset panel Opsi B |
-| Nurma Aulia Azizah | 23031554183 | ENA (derajat, homophily, FRP per klaster, Juli 2025), variasi k dan grid 5 km |
-| Siti Muftiah Ummatun | 23031554162 | Model Opsi A (MLP/GCN/heterogen) dan Opsi B |
+| Aghasi Yanda Wafa Azizah (ketua) | 23031554039 | Desain graf heterogen, akuisisi & pembentukan dataset, integrasi semua alur dan revisi ( akusisi, EDA, ENA, MODEL), Neo4j, laporan akhir, laporan progress, proposal ide, Commit GitHub |
+| Bernicca Olivia Sullivani | 23031554176 | Cleaning check, EDA , PPT, Laporan akhir  |
+| Nurma Aulia Azizah | 23031554183 | ENA, PPT, Laporan akhir |
+| Siti Muftiah Ummatun | 23031554162 | Model Opsi A (MLP/GCN/heterogen) dan Opsi B, PPT, Laporan akhir |
 
 Jenis permasalahan graf: **Node Classification**
 - **Opsi A (utama):** kelas intensitas FRP (rendah / sedang / tinggi) setiap simpul hotspot.
